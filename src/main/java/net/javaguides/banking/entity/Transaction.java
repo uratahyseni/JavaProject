@@ -25,7 +25,7 @@ public class Transaction {
     @Column(nullable=false)
     private LocalDateTime date;
 
-    @ManyToOne
+    @ManyToOne //Shumë transaksione mund të lidhen me një llogari
     @JoinColumn(name="account_id", nullable=false)
-    private Account account;
+    private Account account; //Kjo fushë ruan lidhjen me llogarinë për çdo transaksion
 }

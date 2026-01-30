@@ -22,5 +22,5 @@ public class Customer {
     @Column(nullable=false)
     private String password;
 
-    private String phone;
+    private String phone; //Numri i telefonit i klientit (opsional)
 }

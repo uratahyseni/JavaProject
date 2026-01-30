@@ -15,15 +15,15 @@ public class Card {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(nullable=false, unique=true, length=16)
+    @Column(nullable=false, unique=true, length=16)  //Numri i kartës duhet të jetë unik, 16 karaktere, nuk mund të jetë null
     private String cardNumber;
 
     @Column(nullable=false)
-    private String cardHolderName;
+    private String cardHolderName; //Emri i pronarit të kartës nuk mund të jetë null
 
-    private LocalDate expiryDate;
+    private LocalDate expiryDate; //datën e skadimit të kartës bankare.
 
-    @ManyToOne
+    @ManyToOne //Lidhje many-to-one me llogarinë
     @JoinColumn(name="account_id", nullable=false)
     private Account account;
 }

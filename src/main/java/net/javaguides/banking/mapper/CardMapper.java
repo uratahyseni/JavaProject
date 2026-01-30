@@ -15,3 +15,4 @@ public class CardMapper {
         );
     }
 }
+//Qëllimi kryesor: klienti merr vetëm informacionin e nevojshëm për kartën, jo objektin e plotë Account.

@@ -17,19 +17,26 @@ public class CardController {
         this.cardService = cardService;
     }
 
-    @PostMapping
+    @PostMapping //krijon karte te re dh ekthen objektin e krijuar
     public ResponseEntity<CardDto> create(@RequestBody CardDto dto){
         return ResponseEntity.ok(cardService.create(dto));
     }
 
-    @GetMapping("/account/{accountId}")
+    @GetMapping("/account/{accountId}") //merr te gjitha kartat e nje llogarie
     public ResponseEntity<List<CardDto>> getByAccount(@PathVariable Long accountId){
         return ResponseEntity.ok(cardService.getByAccountId(accountId));
     }
 
-    @DeleteMapping("/{id}")
+    @DeleteMapping("/{id}") //fshin karte sipas id
     public ResponseEntity<String> delete(@PathVariable Long id){
         cardService.delete(id);
         return ResponseEntity.ok("Card deleted");
     }
 }
+
+
+//pathvariable - GET, DELETE, PUT)
+//requestbody- (POST, PUT)
+
+//Pra, PathVariable është për të marrë ID ose ndonjë parametër nga URL,
+// ndërsa RequestBody është për të marrë të dhëna JSON që po dërgojmë.

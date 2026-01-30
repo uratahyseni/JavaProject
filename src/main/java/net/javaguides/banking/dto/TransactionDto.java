@@ -15,3 +15,4 @@ public class TransactionDto {
     private LocalDateTime date;
     private Long accountId;
 }
+ //trasferimin e transakcioneve dmth contoller -service
